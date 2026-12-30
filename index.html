@@ -12,13 +12,13 @@
     :root {
       --primary: #1e3a8a;
       --accent: #3b82f6;
-      --bg: #f5f8ff;
+      --bg: #e6eefc;
       --surface: #ffffff;
       --text: #0f172a;
       --muted: #475569;
-      --border: #dbeafe;
+      --border: #cbd5e1;
       --radius: 16px;
-      --shadow: 0 10px 30px -12px rgba(30, 58, 138, 0.12);
+      --shadow: 0 12px 32px -14px rgba(15, 23, 42, 0.22);
     }
 
     * {
@@ -30,6 +30,11 @@
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(59, 130, 246, 0.22), transparent 42%),
+        radial-gradient(circle at 90% 18%, rgba(30, 58, 138, 0.16), transparent 45%),
+        linear-gradient(180deg, #dbeafe 0%, #eef4ff 45%, #e2ecfc 100%);
+      background-attachment: fixed;
       color: var(--text);
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
@@ -52,9 +57,9 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(245, 248, 255, 0.9);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid rgba(30, 58, 138, 0.08);
+      background: rgba(219, 234, 254, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(30, 58, 138, 0.14);
     }
 
     nav {
@@ -101,7 +106,7 @@
     .btn-primary {
       background-color: var(--primary);
       color: #ffffff;
-      box-shadow: 0 6px 20px rgba(30, 58, 138, 0.2);
+      box-shadow: 0 6px 20px rgba(30, 58, 138, 0.25);
     }
 
     .btn-primary:hover {
@@ -110,14 +115,14 @@
     }
 
     .btn-outline {
-      background-color: #ffffff;
+      background-color: rgba(255, 255, 255, 0.9);
       color: var(--primary);
-      border: 1px solid #bfdbfe;
+      border: 1px solid #93c5fd;
     }
 
     .btn-outline:hover {
       border-color: var(--accent);
-      background-color: #eff6ff;
+      background-color: #ffffff;
     }
 
     .nav-cta {
@@ -136,7 +141,10 @@
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      color: var(--accent);
+      color: var(--primary);
+      background: rgba(59, 130, 246, 0.14);
+      padding: 4px 10px;
+      border-radius: 999px;
       margin-bottom: 10px;
     }
 
@@ -174,7 +182,8 @@
       gap: 8px;
       padding: 6px 14px;
       border-radius: 999px;
-      background-color: #dbeafe;
+      background-color: rgba(30, 58, 138, 0.12);
+      border: 1px solid rgba(30, 58, 138, 0.18);
       color: var(--primary);
       font-size: 0.85rem;
       font-weight: 600;
@@ -224,7 +233,7 @@
       padding: 12px;
       border-radius: 24px;
       box-shadow: var(--shadow);
-      border: 1px solid var(--border);
+      border: 1px solid rgba(30, 58, 138, 0.16);
       max-width: 360px;
       margin: 0 auto;
     }
@@ -254,7 +263,7 @@
 
     .card {
       background: var(--surface);
-      border: 1px solid var(--border);
+      border: 1px solid rgba(30, 58, 138, 0.14);
       border-radius: var(--radius);
       padding: 28px;
       box-shadow: var(--shadow);
@@ -281,7 +290,7 @@
     /* About */
     .about-box {
       background: var(--surface);
-      border: 1px solid var(--border);
+      border: 1px solid rgba(30, 58, 138, 0.14);
       border-radius: 20px;
       padding: 40px;
       box-shadow: var(--shadow);
@@ -302,8 +311,8 @@
       width: 100%;
       height: 160px;
       border-radius: 12px;
-      background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
-      border: 1px dashed #93c5fd;
+      background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+      border: 1px dashed #60a5fa;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -334,7 +343,7 @@
       margin-top: 14px;
       font-size: 0.9rem;
       font-weight: 600;
-      color: var(--accent);
+      color: var(--primary);
     }
 
     .sample-link:hover {
@@ -353,12 +362,12 @@
       align-items: center;
       gap: 10px;
       background: var(--surface);
-      border: 1px solid var(--border);
+      border: 1px solid rgba(30, 58, 138, 0.14);
       padding: 12px 20px;
       border-radius: 12px;
       font-weight: 600;
       color: var(--text);
-      box-shadow: 0 4px 12px rgba(30, 58, 138, 0.05);
+      box-shadow: 0 6px 16px rgba(30, 58, 138, 0.08);
     }
 
     /* Experience */
@@ -370,7 +379,7 @@
 
     .exp-item {
       background: var(--surface);
-      border: 1px solid var(--border);
+      border: 1px solid rgba(30, 58, 138, 0.14);
       border-left: 4px solid var(--primary);
       border-radius: 12px;
       padding: 24px 28px;
@@ -418,10 +427,10 @@
 
     details {
       background: var(--surface);
-      border: 1px solid var(--border);
+      border: 1px solid rgba(30, 58, 138, 0.14);
       border-radius: 12px;
       padding: 18px 22px;
-      box-shadow: 0 4px 12px rgba(30, 58, 138, 0.04);
+      box-shadow: 0 6px 16px rgba(30, 58, 138, 0.08);
     }
 
     summary {
@@ -452,7 +461,7 @@
 
     /* Contact */
     .contact-box {
-      background: var(--primary);
+      background: linear-gradient(135deg, #172554 0%, #1e3a8a 60%, #1d4ed8 100%);
       color: #ffffff;
       border-radius: 24px;
       padding: 56px 40px;
@@ -490,13 +499,13 @@
     }
 
     .btn-ghost-light {
-      background: rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.14);
       color: #ffffff;
       border: 1px solid rgba(255, 255, 255, 0.35);
     }
 
     .btn-ghost-light:hover {
-      background: rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.24);
     }
 
     footer {
@@ -504,7 +513,7 @@
       text-align: center;
       color: var(--muted);
       font-size: 0.9rem;
-      border-top: 1px solid var(--border);
+      border-top: 1px solid rgba(30, 58, 138, 0.14);
     }
 
     @media (max-width: 860px) {
@@ -587,7 +596,6 @@
         </div>
         <div>
           <div class="photo-card">
-            <!-- Ilagay ang filename ng photo mo dito kapag in-upload mo na sa GitHub -->
             <img src="photo.jpg" alt="Alden Christian Garcia, Research and Data Entry Virtual Assistant" />
           </div>
         </div>
@@ -645,7 +653,6 @@
       <h2>Sample Projects &amp; Simulations</h2>
       <p class="section-subtitle">These three cards are currently marked as placeholders and will be updated with my published research and spreadsheet links.</p>
       <div class="grid-3">
-        <!-- Sample 1 -->
         <div class="card">
           <div class="sample-img">
             <span>Placeholder Image</span>
@@ -657,7 +664,6 @@
           <a href="#contact" class="sample-link">Link coming soon →</a>
         </div>
 
-        <!-- Sample 2 -->
         <div class="card">
           <div class="sample-img">
             <span>Placeholder Image</span>
@@ -669,7 +675,6 @@
           <a href="#contact" class="sample-link">Link coming soon →</a>
         </div>
 
-        <!-- Sample 3 -->
         <div class="card">
           <div class="sample-img">
             <span>Placeholder Image</span>
@@ -814,4 +819,4 @@
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
 </body>
-</html> 
+</html>
